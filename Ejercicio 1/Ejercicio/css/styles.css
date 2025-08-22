@@ -1,0 +1,26 @@
+.main {
+    border: 1px solid black; /* Se completa la propiedad border */
+    width: 1200px; /* Se agrega la unidad px */
+    height: 900px; /* Se agrega la unidad px */
+    margin: 0 auto; /* Centra el contenedor */
+}
+
+.header {
+    height: 200px; /* Se agrega la unidad px */
+    width: 1200px; /* Se agrega la unidad px */
+    border: 1px solid blue;
+}
+
+.Logo {
+    height: 200px; /* Se agrega la unidad px */
+    width: 100px; /* Se agrega la unidad px */
+    background-color: #f0f0f0; /* Color de fondo para visualizar el logo */
+    text-align: center; /* Centra el texto */
+    line-height: 200px; /* Alinea verticalmente el texto */
+}
+
+.Parrafo1 {
+    color: green;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
